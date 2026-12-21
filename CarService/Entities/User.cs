@@ -20,7 +20,8 @@ public partial class User
 
     public int RoleId { get; set; }
 
-    public virtual UserRole Role { get; set; } = null!;
+[JsonIgnore]
+    public virtual UserRole? Role { get; set; }
 
 [JsonIgnore]
     public virtual ICollection<ScheduledAppointment> ScheduledAppointments { get; set; } = new List<ScheduledAppointment>();
